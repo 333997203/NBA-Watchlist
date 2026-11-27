@@ -1,0 +1,30 @@
+<!--navbar-->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="/">NBA Watchlist</a>
+          <button class="btn-icon navbar-toggler" type="button" 
+          data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" 
+          aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+          </button>
+            <div class="drawer-body mb-2 md:mb-0">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <% if (title=="Home") { %>
+                      <a class="nav-link active" aria-current="page" href="/home"><i class="fa-solid fa-house"></i> Home</a>
+                  <% } else { %>
+                    <a class="nav-link" aria-current="page" href="/home"><i class="fa-solid fa-house"></i> Home</a>
+                  <% } %>  
+                  </li>
+
+                <li class="nav-item">
+                  <% if (title=="NBA Watchlist") { %>
+                      <a class="nav-link active" aria-current="page" href="/players"><i class="fa-solid fa-basketball"></i>Players</a>
+                  <% } else { %>
+                    <a class="nav-link" aria-current="page" href="/players"><i class="fa-solid fa-basketball"></i>Players</a>
+                  <% } %>  
+                  </li>
+                </ul>
+            </div>
+        </div>
+    </nav>

@@ -1,0 +1,54 @@
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+<!-- Edit page -->
+ <div class="container">
+    <div class="row">
+        <div class ="offset-md-3 col-md-6">
+            <h1><%= title %> </h1>
+            <form class ="form" method ="post" action ="/players/edit/<%= Player._id %>">
+                <div class ="form-group">
+                    <label for="playernameTextField">Player Name</label>
+                    <input type="text" class ="form-control" id="playernameTextField"
+                    placeholder ="Enter the players's name"
+                    name ="playername" value="<%= Player.playername %>" required>
+                </div>
+                <br>
+                <div class ="form-group">
+                    <label for="teamTextField">Team</label>
+                    <input type="text" class ="form-control" id="teamTextField"
+                    placeholder ="Enter the team name"
+                    name ="team" value="<%= Player.team %>" required>
+                </div>
+                <br>
+                <div class ="form-group">
+                    <label for="positionTextField">Position</label>
+                    <input type="text" class ="form-control" id="positionTextField"
+                    placeholder ="Enter the player's position"
+                    name ="position" value="<%= Player.position %>" required>
+                </div>
+                <br> 
+                <div class ="form-group">
+                    <label for="jerseynumberTextField">Jersey Number</label>
+                    <input type ="text" class ="form-control" id="jerseynumberTextField"
+                    placeholder ="Enter the jersey number"
+                    name ="jerseynumber" value="<%= Player.jerseynumber %>" required>
+                </div>
+                <div class ="form-group">
+                    <label for="pointspergameTextField">Points per game</label>
+                    <input type="number" step="0.1" class ="form-control" id="pointspergameTextField"
+                    placeholder ="Enter points per game"
+                    name ="pointspergame" value="<%= Player.pointspergame %>" required>
+                </div>
+                <br>
+                <button class ="btn btn-primary" type ="submit">
+                <i class ="fas fa-edit"></i> Submit
+                </button>
+                <a href ="/players" class ="btn btn-warning">
+                    <i class ="fas fa-undo"></i> Cancel
+                </a>
+            </form>
+        </div>
+    </div>
+ </div>
+
+<%- include ../partials/footer.ejs %>

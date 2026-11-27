@@ -1,0 +1,47 @@
+/* Website background */
+body {
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+.navbar{
+    background-color: midnightblue !important;
+}
+
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+/* Page headings */
+h1{
+    color: midnightblue;
+    font-weight:bold;
+    margin-bottom: 25px;
+}
+
+/* Primary buttons */
+.btn-primary {
+    background-color: darkorange;
+    border-color: darkorange;
+    color: black;
+}
+
+.btn-primary:hover {
+    background-color: orange;
+    border-color: orange;
+    color: black;
+}
+
+/*Player table */
+.table th {
+    background-color: midnightblue;
+    color: white;
+}
+
+/*Form inputs */
+.form-control {
+    border-radius: 5px;
+}

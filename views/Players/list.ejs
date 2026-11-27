@@ -1,0 +1,50 @@
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+    <!--Main content-->
+<main class="container">
+    <div class="row">
+        <div class="offset-md-1 col-md-10">
+            <h1><%= title %></h1>
+            <br>
+            <a href="/players/add" class = "btn btn-primary" role="button">
+                <i class ="fas fa-plus-circle"></i> Add a Player
+            </a>
+            <br>
+            <br>
+            <table class="table table-bordered table-striped table-hover">
+                <!--Header Row-->
+                <tr>
+                    <th class="text-center col-2">Player Name</th>
+                    <th class="text-center col-2">Team</th>
+                    <th class="text-center col-1">Position</th>
+                    <th class="col-4">Jersey Number</th>
+                    <th class="text-center col-1">PPG</th>
+                </tr>
+                <!--Columns-->
+                <% for(let count=0;count<Playerlist.length;count++) { %>
+                    <tr>
+                        <td class="text-center col-2"><%= Playerlist[count].playername %></td>
+                        <td class="text-center col-2"><%= Playerlist[count].team %></td>
+                        <td class="text-center col-1"><%= Playerlist[count].position %></td>
+                        <td class="col-4"><%= Playerlist[count].jerseynumber %></td>
+                        <td class="text-center col-1"><%= Playerlist[count].pointspergame %></td>
+                        <td class="text-center col1-1">
+                            <a href ="/players/edit/<%= Playerlist [count]. _id %>"
+                                class = "btn btn-primary btn-sm">
+                                <i class = "fas fa-pencil-alt"></i> Edit 
+                            </a> 
+                        </td>
+                        <td class="text-center col1-1">
+                            <a href ="/players/delete/<%= Playerlist [count]. _id %>"
+                                class = "btn btn-danger btn-sm" onclick="return confirm ('Are you sure you want to delete this player?')">
+                                <i class = "fas fa-trash-alt"></i> Delete 
+                            </a> 
+                        </td>
+
+                    </tr>
+                <%} %>
+            </table>
+        </div>
+    </div>
+</main>
+<%- include ../partials/footer.ejs %>
